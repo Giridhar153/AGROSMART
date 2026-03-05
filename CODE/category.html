@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plant Categories</title>
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">AGROSMART</div>
+    <nav>
+        <a href="HOME.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+    
+</header>
+ <nav>
+        <a href="disease.html">Back</a>
+    </nav>
+<section class="container">
+
+    <h1>Select Plant Category</h1>
+
+    <div class="card-container">
+
+        <div class="card" onclick="goToPlants('flowers')">
+            <img src="images/flowers.jpg" alt="Flowers">
+            <h3>Flowers</h3>
+        </div>
+
+        <div class="card" onclick="goToPlants('vegetables')">
+            <img src="images/vegetables.jpg" alt="Vegetables">
+            <h3>Vegetables</h3>
+        </div>
+
+        <div class="card" onclick="goToPlants('fruits')">
+            <img src="images/fruits.jpg" alt="Fruits">
+            <h3>Fruits</h3>
+        </div>
+
+        <div class="card" onclick="goToPlants('grains')">
+            <img src="images/grains.jpg" alt="Grains">
+            <h3>Grains</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function goToPlants(type){
+    window.location.href = "plants.html?type=" + type;
+}
+
+<script src="auto-translate.js"></script>
+</script>
+<!-- <script src="auto-translate.js"></script> -->
+</body>
+</html>
